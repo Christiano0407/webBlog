@@ -22,6 +22,6 @@
   },
   "homepage": "https://github.com/Christiano0407/webBlog#readme",
   "devDependencies": {
-    "swiper": "^8.0.7"
+    "swiper": "^12.1.2"
   }
 }
